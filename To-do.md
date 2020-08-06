@@ -1,0 +1,7 @@
+- [ ] Create Example
+  - [ ] Art Assets
+  - [ ] Scene Layout
+  - [ ] Coding
+- [ ] Update export hints for FSM Node's list of States and Transitions
+  - [ ] Awaiting approval for Pull Request ["Enable script class resource exports."](https://github.com/godotengine/godot/pull/32018) to be merged.
+- [ ] State Diagram
