@@ -10,6 +10,7 @@
 - [X] Connection between GraphNodes
   * ```connection_type``` could be getting the wrong variable to compare with.
 - [ ] Connecting algorithm failed to check whether there's already the connection.
+- [ ] Include property change signal
 
 ## Features to Add
 - [ ] Toolbar
