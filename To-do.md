@@ -6,7 +6,11 @@
 - [X] Include property change signal
 
 ## Features to Add
+- [ ] Graph disconnection
 - [ ] Toolbar
+- [ ] Right-click adds new state
+- [ ] When State connects to empty, add new Transition
+  - [ ] Vice Versa
 
 ## Misc
 - [ ] Update export hints for FSM Node's list of States and Transitions
