@@ -8,6 +8,7 @@
 
 ## Bugs to fix
 - [ ] Connection between GraphNodes
+  * ```connection_type``` could be getting the wrong variable to compare with.
 
 ## Features to Add
 - [ ] Toolbar
