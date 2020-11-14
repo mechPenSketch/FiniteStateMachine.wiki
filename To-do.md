@@ -6,5 +6,8 @@
   - [ ] Awaiting approval for Pull Request ["Enable script class resource exports."](https://github.com/godotengine/godot/pull/32018) to be merged.
 - [X] State Diagram
 
-# Bugs to fix
+## Bugs to fix
 - [ ] Connection between GraphNodes
+
+## Features to Add
+- [ ] Toolbar
