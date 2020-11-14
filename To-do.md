@@ -7,8 +7,9 @@
 - [X] State Diagram
 
 ## Bugs to fix
-- [ ] Connection between GraphNodes
+- [X] Connection between GraphNodes
   * ```connection_type``` could be getting the wrong variable to compare with.
+- [ ] Connecting algorithm failed to check whether there's already the connection.
 
 ## Features to Add
 - [ ] Toolbar
