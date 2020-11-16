@@ -6,7 +6,7 @@
 - [X] Include property change signal
 
 ## Features to Add
-- [ ] Graph disconnection
+- [X] Graph disconnection
 - [ ] Toolbar
 - [ ] Right-click adds new state
 - [ ] When State connects to empty, add new Transition
