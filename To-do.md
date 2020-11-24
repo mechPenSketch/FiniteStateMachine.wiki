@@ -8,5 +8,5 @@
   - [ ] Vice Versa
 
 ## Misc
-- [ ] Update export hints for FSM Node's list of States and Transitions
+- [ ] Update export hints for FSM Node's list of States and Transitions (as Resources)
   - [ ] Awaiting approval for Pull Request ["Enable script class resource exports."](https://github.com/godotengine/godot/pull/32018) to be merged.
