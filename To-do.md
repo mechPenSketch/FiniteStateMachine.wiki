@@ -1,12 +1,7 @@
 ## Bugs to fix
-- [X] Connection between GraphNodes
-  * ```connection_type``` could be getting the wrong variable to compare with.
-  * No, it's gotten from the wrong side.
-- [X] Connecting algorithm failed to check whether there's already the connection.
-- [X] Include property change signal
+- [ ] Graph connections disappear when changed to another scene.
 
 ## Features to Add
-- [X] Graph disconnection
 - [ ] Toolbar
 - [ ] Right-click adds new state
 - [ ] When State connects to empty, add new Transition
