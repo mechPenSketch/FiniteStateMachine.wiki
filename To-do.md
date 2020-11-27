@@ -1,6 +1,6 @@
 ## Bugs to fix
 - [ ] Graph connections disappear when changed to another scene.
-- [ ] Transition can't connect to State.
+- [X] Transition can't connect to State.
 
 ## Features to Add
 - [ ] Toolbar
