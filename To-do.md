@@ -1,5 +1,5 @@
 ## Bugs to fix
-- [ ] Graph connections disappear when changed to another scene.
+- [X] Graph connections disappear when changed to another scene.
 - [X] Transition can't connect to State.
 - [ ] Editing on main screen does not mark the scene as unsaved(*).
 
