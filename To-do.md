@@ -4,6 +4,7 @@
 ## Features to Add
 - [ ] Toolbar
   - [X] Adding Component
+  - [ ] Toggle: Set Mouse Filter between Stop and Ignore
 - [X] Right-click adds new state
 - [ ] When State connects to empty, add new Transition
   - [ ] Vice Versa
