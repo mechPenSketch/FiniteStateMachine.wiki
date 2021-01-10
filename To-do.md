@@ -4,7 +4,7 @@
 ## Features to Add
 - [ ] Toolbar
   - [X] Adding Component
-- [ ] Right-click adds new state
+- [X] Right-click adds new state
 - [ ] When State connects to empty, add new Transition
   - [ ] Vice Versa
 
