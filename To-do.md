@@ -8,7 +8,7 @@
 - [X] Right-click adds new state
 - [ ] When State connects to empty, add new Transition
   - [ ] Vice Versa
-- [ ] Selecting FSM (node) changes main screen to FSM
+- [X] Selecting FSM (node) changes main screen to FSM
 
 ## Misc
 - [ ] Update export hints for FSM Node's list of States and Transitions (as Resources)
