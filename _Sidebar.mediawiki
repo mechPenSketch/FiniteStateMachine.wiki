@@ -1,4 +1,4 @@
 [[Home]]
 : [[What is FSM?]]
 : [[Interface]]
-: [[Nodes and Resources]]
+: [[Nodes]]
